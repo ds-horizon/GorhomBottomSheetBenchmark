@@ -1,22 +1,49 @@
-import React, { useCallback, useRef } from 'react';
-import { View, Text, StyleSheet, Button } from 'react-native';
+import React, { useCallback, useRef, useState, useEffect } from 'react';
+import { View, StyleSheet, Button } from 'react-native';
 import { GestureHandlerRootView } from 'react-native-gesture-handler';
 import { BottomSheetModal, BottomSheetModalProvider } from '@gorhom/bottom-sheet';
 import { SimpleBottomSheet } from './src/components/SimpleBottomSheet';
 import { ComplexBottomSheet } from './src/components/ComplexBottomSheet';
+import {PerformanceTracker} from '@d11/marco';
+
+PerformanceTracker.configure({
+  persistToFile: true,
+});
 
 const App = () => {
-  // refs
   const simpleSheetRef = useRef<BottomSheetModal>(null);
   const complexSheetRef = useRef<BottomSheetModal>(null);
+  const [showSimpleSheet, setShowSimpleSheet] = useState(false);
+  const [showComplexSheet, setShowComplexSheet] = useState(false);
 
-  // callbacks
+  const handleSimpleSheetDismiss = useCallback(() => {
+    setShowSimpleSheet(false);
+  }, []);
+
+  const handleComplexSheetDismiss = useCallback(() => {
+    setShowComplexSheet(false);
+  }, []);
+
+  useEffect(() => {
+    if (showSimpleSheet && simpleSheetRef.current) {
+      simpleSheetRef.current.present();
+    }
+  }, [showSimpleSheet]);
+
+  useEffect(() => {
+    if (showComplexSheet && complexSheetRef.current) {
+      complexSheetRef.current.present();
+    }
+  }, [showComplexSheet]);
+
   const handleSimpleSheetPress = useCallback(() => {
-    simpleSheetRef.current?.present();
+    PerformanceTracker.track('start_time', Date.now());
+    setShowSimpleSheet(true);
   }, []);
 
   const handleComplexSheetPress = useCallback(() => {
-    complexSheetRef.current?.present();
+    PerformanceTracker.track('start_time_complex', Date.now());
+    setShowComplexSheet(true);
   }, []);
 
   return (
@@ -35,8 +62,18 @@ const App = () => {
             color="black"
           />
         </View>
-        <SimpleBottomSheet ref={simpleSheetRef} />
-        <ComplexBottomSheet ref={complexSheetRef} />
+        {showSimpleSheet && (
+          <SimpleBottomSheet
+            ref={simpleSheetRef}
+            onDismiss={handleSimpleSheetDismiss}
+          />
+        )}
+        {showComplexSheet && (
+          <ComplexBottomSheet
+            ref={complexSheetRef}
+            onDismiss={handleComplexSheetDismiss}
+          />
+        )}
       </BottomSheetModalProvider>
     </GestureHandlerRootView>
   );

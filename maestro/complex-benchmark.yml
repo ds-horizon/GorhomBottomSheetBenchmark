@@ -1,0 +1,12 @@
+appId: com.gorhombottomsheetbenchmark
+---
+- repeat:
+    times: 50
+    commands:
+      - launchApp
+      - assertVisible: "Open Complex Sheet"
+      - tapOn: "Open Complex Sheet"
+      - assertVisible: "Complex Bottom Sheet"
+
+
+
