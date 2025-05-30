@@ -5,7 +5,7 @@ module.exports = {
     dataDir: [
       { path: './marco-reports/android/V4/log_real_device.json', reportName: 'realDevice_V4' },
       { path: './marco-reports/android/V4/log_emulator.json', reportName: 'emulator_V4' },
-      { path: './marco-reports/android/V5/log_realDevice.json', reportName: 'realDevice_V5' },
+      { path: './marco-reports/android/V5/log_real_device.json', reportName: 'realDevice_V5' },
       { path: './marco-reports/android/V5/log_emulator.json', reportName: 'emulator_V5' },
     ],
     port: '8080',
