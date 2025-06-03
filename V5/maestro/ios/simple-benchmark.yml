@@ -1,0 +1,13 @@
+appId: org.reactjs.native.example.GorhomBottomSheetBenchmark
+---
+# Simple Bottom Sheet Test
+- repeat:
+    times: 50
+    commands:
+      - launchApp
+      - assertVisible: ""
+
+
+
+
+

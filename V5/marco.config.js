@@ -9,16 +9,12 @@ module.exports = {
     port: '8080',
   },
   ios: {
-    packageName: 'org.reactjs.native.example.NavigationBenchmark', // Update if your package name is different
+    packageName: 'org.reactjs.native.example.GorhomBottomSheetBenchmark', // Update if your package name is different
     outputPath: './marco-reports/ios',
     dataDir: [{
-      path: './marco-reports/ios/js_log.json',
-      reportName: 'ios_JSStackNavigation'
-    },
-      {
-        path: './marco-reports/ios/native_log.json',
-        reportName: 'ios_NativeStackNavigation'
-      }],
+      path: './marco-reports/ios/log_simulator.json',
+      reportName: 'ios_Simulator',
+    }],
     port: '8080',
   }
 };

@@ -1,0 +1,402 @@
+[
+  {
+    "tagName" : "AppLaunchStart",
+    "timestamp" : 1748855391109
+  },
+  {
+    "tagName" : "Load_Time",
+    "timestamp" : 1748855391186
+  },
+  {
+    "tagName" : "AppLaunchStart",
+    "timestamp" : 1748855393222
+  },
+  {
+    "tagName" : "Load_Time",
+    "timestamp" : 1748855393297
+  },
+  {
+    "tagName" : "AppLaunchStart",
+    "timestamp" : 1748855395329
+  },
+  {
+    "tagName" : "Load_Time",
+    "timestamp" : 1748855395405
+  },
+  {
+    "tagName" : "AppLaunchStart",
+    "timestamp" : 1748855397450
+  },
+  {
+    "tagName" : "Load_Time",
+    "timestamp" : 1748855397561
+  },
+  {
+    "tagName" : "AppLaunchStart",
+    "timestamp" : 1748855399507
+  },
+  {
+    "tagName" : "Load_Time",
+    "timestamp" : 1748855399585
+  },
+  {
+    "tagName" : "AppLaunchStart",
+    "timestamp" : 1748855401605
+  },
+  {
+    "tagName" : "Load_Time",
+    "timestamp" : 1748855401682
+  },
+  {
+    "tagName" : "AppLaunchStart",
+    "timestamp" : 1748855403719
+  },
+  {
+    "tagName" : "Load_Time",
+    "timestamp" : 1748855403824
+  },
+  {
+    "tagName" : "AppLaunchStart",
+    "timestamp" : 1748855405772
+  },
+  {
+    "tagName" : "Load_Time",
+    "timestamp" : 1748855405855
+  },
+  {
+    "tagName" : "AppLaunchStart",
+    "timestamp" : 1748855407875
+  },
+  {
+    "tagName" : "Load_Time",
+    "timestamp" : 1748855407978
+  },
+  {
+    "tagName" : "AppLaunchStart",
+    "timestamp" : 1748855409938
+  },
+  {
+    "tagName" : "Load_Time",
+    "timestamp" : 1748855410022
+  },
+  {
+    "tagName" : "AppLaunchStart",
+    "timestamp" : 1748855412013
+  },
+  {
+    "tagName" : "Load_Time",
+    "timestamp" : 1748855412089
+  },
+  {
+    "tagName" : "AppLaunchStart",
+    "timestamp" : 1748855414125
+  },
+  {
+    "tagName" : "Load_Time",
+    "timestamp" : 1748855414227
+  },
+  {
+    "tagName" : "AppLaunchStart",
+    "timestamp" : 1748855416203
+  },
+  {
+    "tagName" : "Load_Time",
+    "timestamp" : 1748855416287
+  },
+  {
+    "tagName" : "AppLaunchStart",
+    "timestamp" : 1748855418316
+  },
+  {
+    "tagName" : "Load_Time",
+    "timestamp" : 1748855418420
+  },
+  {
+    "tagName" : "AppLaunchStart",
+    "timestamp" : 1748855420399
+  },
+  {
+    "tagName" : "Load_Time",
+    "timestamp" : 1748855420501
+  },
+  {
+    "tagName" : "AppLaunchStart",
+    "timestamp" : 1748855422485
+  },
+  {
+    "tagName" : "Load_Time",
+    "timestamp" : 1748855422591
+  },
+  {
+    "tagName" : "AppLaunchStart",
+    "timestamp" : 1748855424581
+  },
+  {
+    "tagName" : "Load_Time",
+    "timestamp" : 1748855424686
+  },
+  {
+    "tagName" : "AppLaunchStart",
+    "timestamp" : 1748855426677
+  },
+  {
+    "tagName" : "Load_Time",
+    "timestamp" : 1748855426753
+  },
+  {
+    "tagName" : "AppLaunchStart",
+    "timestamp" : 1748855428780
+  },
+  {
+    "tagName" : "Load_Time",
+    "timestamp" : 1748855428886
+  },
+  {
+    "tagName" : "AppLaunchStart",
+    "timestamp" : 1748855430856
+  },
+  {
+    "tagName" : "Load_Time",
+    "timestamp" : 1748855430961
+  },
+  {
+    "tagName" : "AppLaunchStart",
+    "timestamp" : 1748855432933
+  },
+  {
+    "tagName" : "Load_Time",
+    "timestamp" : 1748855433019
+  },
+  {
+    "tagName" : "AppLaunchStart",
+    "timestamp" : 1748855435037
+  },
+  {
+    "tagName" : "Load_Time",
+    "timestamp" : 1748855435140
+  },
+  {
+    "tagName" : "AppLaunchStart",
+    "timestamp" : 1748855437136
+  },
+  {
+    "tagName" : "Load_Time",
+    "timestamp" : 1748855437234
+  },
+  {
+    "tagName" : "AppLaunchStart",
+    "timestamp" : 1748855439192
+  },
+  {
+    "tagName" : "Load_Time",
+    "timestamp" : 1748855439272
+  },
+  {
+    "tagName" : "AppLaunchStart",
+    "timestamp" : 1748855441296
+  },
+  {
+    "tagName" : "Load_Time",
+    "timestamp" : 1748855441401
+  },
+  {
+    "tagName" : "AppLaunchStart",
+    "timestamp" : 1748855443392
+  },
+  {
+    "tagName" : "Load_Time",
+    "timestamp" : 1748855443497
+  },
+  {
+    "tagName" : "AppLaunchStart",
+    "timestamp" : 1748855445480
+  },
+  {
+    "tagName" : "Load_Time",
+    "timestamp" : 1748855445585
+  },
+  {
+    "tagName" : "AppLaunchStart",
+    "timestamp" : 1748855447542
+  },
+  {
+    "tagName" : "Load_Time",
+    "timestamp" : 1748855447618
+  },
+  {
+    "tagName" : "AppLaunchStart",
+    "timestamp" : 1748855449653
+  },
+  {
+    "tagName" : "Load_Time",
+    "timestamp" : 1748855449757
+  },
+  {
+    "tagName" : "AppLaunchStart",
+    "timestamp" : 1748855451670
+  },
+  {
+    "tagName" : "Load_Time",
+    "timestamp" : 1748855451747
+  },
+  {
+    "tagName" : "AppLaunchStart",
+    "timestamp" : 1748855453815
+  },
+  {
+    "tagName" : "Load_Time",
+    "timestamp" : 1748855453918
+  },
+  {
+    "tagName" : "AppLaunchStart",
+    "timestamp" : 1748855455883
+  },
+  {
+    "tagName" : "Load_Time",
+    "timestamp" : 1748855455988
+  },
+  {
+    "tagName" : "AppLaunchStart",
+    "timestamp" : 1748855457961
+  },
+  {
+    "tagName" : "Load_Time",
+    "timestamp" : 1748855458066
+  },
+  {
+    "tagName" : "AppLaunchStart",
+    "timestamp" : 1748855460000
+  },
+  {
+    "tagName" : "Load_Time",
+    "timestamp" : 1748855460076
+  },
+  {
+    "tagName" : "AppLaunchStart",
+    "timestamp" : 1748855462073
+  },
+  {
+    "tagName" : "Load_Time",
+    "timestamp" : 1748855462149
+  },
+  {
+    "tagName" : "AppLaunchStart",
+    "timestamp" : 1748855464199
+  },
+  {
+    "tagName" : "Load_Time",
+    "timestamp" : 1748855464302
+  },
+  {
+    "tagName" : "AppLaunchStart",
+    "timestamp" : 1748855466250
+  },
+  {
+    "tagName" : "Load_Time",
+    "timestamp" : 1748855466327
+  },
+  {
+    "tagName" : "AppLaunchStart",
+    "timestamp" : 1748855468335
+  },
+  {
+    "tagName" : "Load_Time",
+    "timestamp" : 1748855468412
+  },
+  {
+    "tagName" : "AppLaunchStart",
+    "timestamp" : 1748855470433
+  },
+  {
+    "tagName" : "Load_Time",
+    "timestamp" : 1748855470514
+  },
+  {
+    "tagName" : "AppLaunchStart",
+    "timestamp" : 1748855472550
+  },
+  {
+    "tagName" : "Load_Time",
+    "timestamp" : 1748855472653
+  },
+  {
+    "tagName" : "AppLaunchStart",
+    "timestamp" : 1748855474604
+  },
+  {
+    "tagName" : "Load_Time",
+    "timestamp" : 1748855474681
+  },
+  {
+    "tagName" : "AppLaunchStart",
+    "timestamp" : 1748855476725
+  },
+  {
+    "tagName" : "Load_Time",
+    "timestamp" : 1748855476829
+  },
+  {
+    "tagName" : "AppLaunchStart",
+    "timestamp" : 1748855478813
+  },
+  {
+    "tagName" : "Load_Time",
+    "timestamp" : 1748855478919
+  },
+  {
+    "tagName" : "AppLaunchStart",
+    "timestamp" : 1748855480829
+  },
+  {
+    "tagName" : "Load_Time",
+    "timestamp" : 1748855480936
+  },
+  {
+    "tagName" : "AppLaunchStart",
+    "timestamp" : 1748855482870
+  },
+  {
+    "tagName" : "Load_Time",
+    "timestamp" : 1748855482943
+  },
+  {
+    "tagName" : "AppLaunchStart",
+    "timestamp" : 1748855485175
+  },
+  {
+    "tagName" : "Load_Time",
+    "timestamp" : 1748855485250
+  },
+  {
+    "tagName" : "AppLaunchStart",
+    "timestamp" : 1748855487457
+  },
+  {
+    "tagName" : "Load_Time",
+    "timestamp" : 1748855487562
+  },
+  {
+    "tagName" : "AppLaunchStart",
+    "timestamp" : 1748855489548
+  },
+  {
+    "tagName" : "Load_Time",
+    "timestamp" : 1748855489650
+  },
+  {
+    "tagName" : "AppLaunchStart",
+    "timestamp" : 1748855491614
+  },
+  {
+    "tagName" : "Load_Time",
+    "timestamp" : 1748855491719
+  },
+  {
+    "tagName" : "AppLaunchStart",
+    "timestamp" : 1748855493695
+  },
+  {
+    "tagName" : "Load_Time",
+    "timestamp" : 1748855493798
+  }
+]
