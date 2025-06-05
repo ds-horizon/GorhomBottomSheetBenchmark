@@ -1,5 +1,5 @@
 # Gorhom BottomSheet Benchmark
-This repo benchmarks the performance of [Gorhom BottomSheet](https://github.com/gorhom/react-native-bottom-sheet) across React Native versions using [Marco](https://marco.dreamsportslabs.com).
+This repo benchmarks loadTime of [`@gorhom/bottom-sheet`](https://github.com/gorhom/react-native-bottom-sheet) across multiple library versions using [Marco](https://marco.dreamsportslabs.com).
 The BottomSheet is rendered **immediately on app startup**, and we measure how long it takes to fully load and appear.
 
 ## Benchmarking Metrics 📊
