@@ -46,6 +46,8 @@ These benchmarks were conducted on:
 
 🔗 **Live Benchmark Results:** [Click here](https://dream-sports-labs.github.io/GorhomBottomSheetBenchmark/)
 
+<img src="./assets/app/app.gif" alt="App Demo" width="300" />
+
 ## Marco Reports Screenshots
 <img src="/assets/benchmarks/android/android_realDevice_iteration.png" alt="android_realDevice_iteration" width="600"/>
 
