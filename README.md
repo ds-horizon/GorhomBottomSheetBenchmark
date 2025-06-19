@@ -1,9 +1,21 @@
 # Gorhom BottomSheet Benchmark
-This repo benchmarks loadTime of [`@gorhom/bottom-sheet`](https://github.com/gorhom/react-native-bottom-sheet) across multiple library versions using [Marco](https://marco.dreamsportslabs.com).
-The BottomSheet is rendered **immediately on app startup**, and we measure how long it takes to fully load and appear.
+Bottom sheets are commonly used in modern mobile UIs. Delays in their rendering can impact perceived app performance and user experience. This benchmark provides clear data on startup rendering differences between v4 and v5 of the library.  
+**This repo benchmarks the load time performance of [`@gorhom/bottom-sheet`](https://github.com/gorhom/react-native-bottom-sheet) across versions using the [Marco](https://github.com/mrousavy/marco) performance tool.**
+
 
 ## Benchmarking Metrics 📊
-- **Load Time**: Measures time from app cold start to BottomSheet render complete.
+- **Load Time**: Measures time from app cold start (marker_start) to the completion of BottomSheet rendering (marker_end).
+
+   <img src="./assets/diagram.png" alt="App Demo" width="400" />
+  
+- App Demo 
+
+   <img src="./assets/app/app.gif" alt="App Demo" width="270" />
+
+## Summary of Result
+BottomSheet v5 shows notable performance improvements over v4:
+- Android (Low-End Device): 350 ms → 290 ms (~17% faster)
+- iOS Simulator: 611.4 ms → 92.7 ms (~85% faster)
 
 ## About the Benchmarking Process 📝
 
@@ -39,10 +51,10 @@ These benchmarks were conducted on:
 
 ## Results
 
-| Version | Gorhom BottomSheet Version   | Load Time on App Launch (ms) | Device          |
-| ------- | ---------------------------- | ---------------------------- | --------------- |
-| V4      | `@gorhom/bottom-sheet@4.4.5` | **350 ms**                   | Android Low-End |
-| V5      | `@gorhom/bottom-sheet@5.0.0` | **290 ms**                   | Android Low-End |
+| Version | Gorhom BottomSheet Version   | Android Low-End (LoadTime) | iosSimulator (LoadTime) |
+| ------- | ---------------------------- |----------------------------|-------------------------|
+| V4      | `@gorhom/bottom-sheet@4.4.5` | **350 ms**                 | **611.4 ms**            |
+| V5      | `@gorhom/bottom-sheet@5.0.0` | **290 ms**                 | **92.7 ms**             |
 
 🔗 **Live Benchmark Results:** [Click here](https://dream-sports-labs.github.io/GorhomBottomSheetBenchmark/)
 
@@ -117,8 +129,6 @@ yarn ios
 ```
 yarn android
 ```
-
-<img src="./assets/app/app.gif" alt="App Demo" width="300" />
 
 ---
 
