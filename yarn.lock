@@ -1022,10 +1022,10 @@
   resolved "https://registry.yarnpkg.com/@bcoe/v8-coverage/-/v8-coverage-0.2.3.tgz#75a2e8b51cb758a7553d6804a5932d7aace75c39"
   integrity sha512-0hYQ8SB4Db5zvZB4axdMHGwEaQjkZzFjQiN9LVYvIFB2nSUHW9tYpxWriPrWDASIxiaXax83REcLxuSdnGPZtw==
 
-"@d11/marco@^0.0.12":
-  version "0.0.12"
-  resolved "https://registry.yarnpkg.com/@d11/marco/-/marco-0.0.12.tgz#caceb64714211f3a5408139032e58a4ec00d692b"
-  integrity sha512-xoXhGIcbsgfVx/D8iPj/HRQ+ZE7zI70ociBAn+EBujWsp1pgiT2viRO7crPF/J1eWn7ocXjhpiexS+9f5EHhKQ==
+"@d11/marco@^0.0.14":
+  version "0.0.14"
+  resolved "https://registry.yarnpkg.com/@d11/marco/-/marco-0.0.14.tgz#912bc399745fd42c77a99d288a38113a5ce359e6"
+  integrity sha512-c2QrIkJjnVP5IHZD62mS+RPC+3vLzZgyv/y8jkUn0DU4XTDCbHICUOG5b6e/tugApKTr9opLl+nBuNEIY2Whtg==
   dependencies:
     commander "^12.1.0"
     cosmiconfig "^9.0.0"

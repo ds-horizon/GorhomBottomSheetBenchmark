@@ -1022,10 +1022,10 @@
   resolved "https://registry.npmjs.org/@bcoe/v8-coverage/-/v8-coverage-0.2.3.tgz"
   integrity sha512-0hYQ8SB4Db5zvZB4axdMHGwEaQjkZzFjQiN9LVYvIFB2nSUHW9tYpxWriPrWDASIxiaXax83REcLxuSdnGPZtw==
 
-"@d11/marco@^0.0.11":
-  version "0.0.11"
-  resolved "https://registry.yarnpkg.com/@d11/marco/-/marco-0.0.11.tgz#08db0a01f4377a8c65257fd6c581a329c9bf7f52"
-  integrity sha512-2p1c3NAYg4mpSat26ndxEN8k2gTKouvUrSuIUPdIlcwVqauIXIduZ4KA1jPFoC/jrJ9NDjapM7UFNEb4DG9/2g==
+"@d11/marco@^0.0.14":
+  version "0.0.14"
+  resolved "https://registry.yarnpkg.com/@d11/marco/-/marco-0.0.14.tgz#912bc399745fd42c77a99d288a38113a5ce359e6"
+  integrity sha512-c2QrIkJjnVP5IHZD62mS+RPC+3vLzZgyv/y8jkUn0DU4XTDCbHICUOG5b6e/tugApKTr9opLl+nBuNEIY2Whtg==
   dependencies:
     commander "^12.1.0"
     cosmiconfig "^9.0.0"
