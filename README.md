@@ -41,13 +41,13 @@ These benchmarks were conducted on:
 1. **Initial Marker – App Start (T0):**
     - The T0 marker is recorded on the native side during onCreate on Android and app startup on iOS.
     - This is injected via PerformanceTracker.track() in native code:
-      - Android [MainApplication.kt](https://github.com/dream-sports-labs/GorhomBottomSheetBenchmark/blob/main/V5/android/app/src/main/java/com/gorhombottomsheetbenchmark/MainApplication.kt) 
-      - iOS [AppDelegate.swift](https://github.com/dream-sports-labs/GorhomBottomSheetBenchmark/blob/main/V5/ios/GorhomBottomSheetBenchmark/AppDelegate.swift)
+      - Android [MainApplication.kt](https://github.com/ds-horizon/GorhomBottomSheetBenchmark/blob/main/V5/android/app/src/main/java/com/gorhombottomsheetbenchmark/MainApplication.kt) 
+      - iOS [AppDelegate.swift](https://github.com/ds-horizon/GorhomBottomSheetBenchmark/blob/main/V5/ios/GorhomBottomSheetBenchmark/AppDelegate.swift)
 
 2. **Final Marker – BottomSheet Fully Rendered (T1):**
     - T1 is logged once the initial content on bottomsheet finishes rendering.
     - We wrap the initial bottomsheet content using Marco's [PerformanceTracker](https://marco.dreamsportslabs.com/api/tracking-screen/) component.
-    - Code [reference](https://github.com/dream-sports-labs/GorhomBottomSheetBenchmark/blob/main/V5/App.tsx)
+    - Code [reference](https://github.com/ds-horizon/GorhomBottomSheetBenchmark/blob/main/V5/App.tsx)
 
 ## Results
 
@@ -56,7 +56,7 @@ These benchmarks were conducted on:
 | V4      | `@gorhom/bottom-sheet@4.4.5` | **350 ms**                 | **611.4 ms**            |
 | V5      | `@gorhom/bottom-sheet@5.0.0` | **290 ms**                 | **92.7 ms**             |
 
-🔗 **Live Benchmark Results:** [Click here](https://dream-sports-labs.github.io/GorhomBottomSheetBenchmark/)
+🔗 **Live Benchmark Results:** [Click here](https://ds-horizon.github.io/GorhomBottomSheetBenchmark/)
 
 ## Marco Reports Screenshots
 <img src="/assets/benchmarks/android/android_realDevice_iteration.png" alt="android_realDevice_iteration" width="600"/>
@@ -97,7 +97,7 @@ GorhomBottomSheetBenchmark/
 ```
 ### Clone & Install
 ```
-git clone https://github.com/dream-sports-labs/GorhomBottomSheetBenchmark.git
+git clone https://github.com/ds-horizon/GorhomBottomSheetBenchmark.git
 cd GorhomBottomSheetBenchmark
 yarn install
 ```
